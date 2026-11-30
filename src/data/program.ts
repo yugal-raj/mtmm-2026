@@ -107,7 +107,7 @@ export const program: ProgramDay[] = [
       {
         name: "Session VII",
         items: [
-          { kind: "talk", time: "09:00–09:30", speaker: "Prof. Masahiro Yamashita", affiliation: "Tohoku University, Japan", title: "Molecular Spin Qubits toward Quantum Computer and High-Density Memory Devices Based on Molecular Magnets" },
+          { kind: "talk", time: "09:00–09:30", speaker: "Prof. Federico Totti", affiliation: "University of Florence, Italy", title: "Tuning the Molecular Beat: From Atomic Doping to Photoactivated Spin Coupling" },
           { kind: "talk", time: "09:30–10:00", speaker: "Prof. Swapan Kumar Pati", affiliation: "JNCASR, India", title: "Computational Modeling of Competing Quantum Magnetic Phases and Possible Quantum Spin Liquid Candidates" },
           { kind: "talk", time: "10:00–10:30", speaker: "Prof. Gopalan Rajaraman", affiliation: "IIT Bombay, India", title: "Accelerating the Discovery of Molecular Magnets through Machine Learning and Generative Artificial Intelligence" },
           { kind: "short", time: "10:30–10:50", speaker: "Prof. Prashurya Pritam Mudoi", affiliation: "Dibrugarh University, Assam", title: "Protonation-Assisted Charge Transfer and Magnetic Properties in Cyanido-Bridged Heterometallic Complexes" },
@@ -131,16 +131,16 @@ export const program: ProgramDay[] = [
         items: [
           { kind: "talk", time: "15:05–15:35", speaker: "Prof. Nathalie Guihéry", affiliation: "University of Toulouse, France", title: "Impact of the Magneto-electric Effect on the ZFS Parameters" },
           { kind: "talk", time: "15:35–16:05", speaker: "Prof. Maheswaran Shanmugam", affiliation: "IIT Bombay, India", title: "Quantifying Magnetic Anisotropy and Exchange Interactions in a Metamagnetic Cobalt(II) System Based on Ferromagnetically Coupled Ising Spin Chains" },
-          { kind: "short", time: "16:05–16:25", speaker: "Dr. Rajamani Raghunathan", affiliation: "UGC-DAE CSR Indore", title: "Unconventional electronic and magnetic ground states of 5/7 skewed ladder" },
-          { kind: "break", time: "16:25–16:40", label: "Tea Break" },
+          { kind: "break", time: "16:05–16:20", label: "Tea Break" },
         ],
       },
       {
         name: "Session X",
         items: [
-          { kind: "talk", time: "16:40–17:10", speaker: "Prof. Federico Totti", affiliation: "University of Florence, Italy", title: "Tuning the Molecular Beat: From Atomic Doping to Photoactivated Spin Coupling" },
-          { kind: "talk", time: "17:10–17:40", speaker: "Dr. Mahesh Sundararajan", affiliation: "BARC, Mumbai, India", title: "Tuning the Magnetic Anisotropy of Co(II)TPMA Complexes decorated with Supramolecular Architectures" },
-          { kind: "short", time: "17:40–18:00", speaker: "Prof. Pratap Vishnoi", affiliation: "JNCASR, India", title: "Steering Lattice Dimensionality and Magnetism in Low-Dimensional Halide Perovskites by Chemical Design" },
+          { kind: "talk", time: "16:20–16:50", speaker: "Dr. Mahesh Sundararajan", affiliation: "BARC, Mumbai, India", title: "Tuning the Magnetic Anisotropy of Co(II)TPMA Complexes decorated with Supramolecular Architectures" },
+          { kind: "short", time: "16:50–17:10", speaker: "Prof. Pratap Vishnoi", affiliation: "JNCASR, India", title: "Steering Lattice Dimensionality and Magnetism in Low-Dimensional Halide Perovskites by Chemical Design" },
+          { kind: "talk", time: "17:10–17:40", speaker: "Prof. Masahiro Yamashita", affiliation: "Tohoku University, Japan", title: "Molecular Spin Qubits toward Quantum Computer and High-Density Memory Devices Based on Molecular Magnets" },
+          { kind: "short", time: "17:40–18:00", speaker: "Dr. Rajamani Raghunathan", affiliation: "UGC-DAE CSR Indore", title: "Unconventional electronic and magnetic ground states of 5/7 skewed ladder" },
           dinner,
         ],
       },
