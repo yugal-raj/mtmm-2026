@@ -39,6 +39,9 @@ const sponsors = [
     // WHY: Client asked for BRNS to be listed directly after Quantum Design (5 Dec 2026)
     width: 518,
     height: 593,
+    // WHY: Near-square logo — in the default short box it rendered only ~85px wide and looked far
+    // smaller than the wide logos, so it gets a taller box to match their visual weight
+    logoBoxClassName: "h-32 md:h-40",
   },
   {
     name: "Labindia Analytical",
@@ -76,7 +79,10 @@ export default function Sponsors() {
               >
                 {/* WHY: A fixed, modest logo box keeps every logo at a similar visual size — very wide
                     logos are capped by width and squarer ones by height, so no sponsor dominates by accident */}
-                <div className="flex h-20 md:h-24 w-full items-center justify-center">
+                {/* WHY: Every logo area reserves the tallest logo box (BRNS, h-32 md:h-40) so all rows of tiles are
+                    the same height; flex-1 keeps each logo vertically centred with the names aligned along the bottom */}
+                <div className="flex min-h-32 md:min-h-40 w-full flex-1 items-center justify-center">
+                <div className={`flex ${sponsor.logoBoxClassName ?? "h-20 md:h-24"} w-full items-center justify-center`}>
                   <Image
                     src={sponsor.logo}
                     alt={`${sponsor.name} logo`}
@@ -87,6 +93,7 @@ export default function Sponsors() {
                     sizes="(min-width: 1024px) 300px, (min-width: 768px) 45vw, 85vw"
                     className="max-h-full max-w-full w-auto h-auto object-contain"
                   />
+                </div>
                 </div>
                 <p className="pt-4 text-center font-medium text-gray-800 group-hover:text-[#2364b7]">
                   {sponsor.name}
