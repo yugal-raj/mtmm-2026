@@ -33,6 +33,14 @@ const sponsors = [
     height: 185,
   },
   {
+    name: "Board of Research in Nuclear Sciences (BRNS)",
+    logo: "/images/sponsors/brns-logo.jpeg",
+    website: "https://brns.res.in",
+    // WHY: Client asked for BRNS to be listed directly after Quantum Design (5 Dec 2026)
+    width: 518,
+    height: 593,
+  },
+  {
     name: "Labindia Analytical",
     logo: "/images/sponsors/labindia-logo.png",
     website: "https://labindia-analytical.com/",
@@ -54,7 +62,7 @@ export default function Sponsors() {
           >Our Sponsors</h2>
 
           {/* WHY: Flex-wrap + justify-center (instead of CSS grid) so an incomplete last row is centred
-              rather than leaving a lone card at the left edge (5 sponsors = 3 + 2 on desktop, 2 + 2 + 1 on tablet) */}
+              rather than leaving a lone card at the left edge (currently 6 sponsors = 3 + 3 on desktop, 2 + 2 + 2 on tablet) */}
           <div className="flex flex-wrap justify-center gap-6 lg:gap-8 pt-8">
             {sponsors.map((sponsor) => (
               <a
